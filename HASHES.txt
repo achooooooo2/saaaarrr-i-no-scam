@@ -1,0 +1,33 @@
+SHA-256 checksums — evidence integrity
+=======================================
+Generated 2026-06-08. Verify with:  sha256sum <file>   (or  Get-FileHash <file> -Algorithm SHA256)
+
+ORIGINALS (unmodified source evidence)
+--------------------------------------
+A118704848A753C2E4809C61EF98593BF94998219C43CB525AEB95DBBB5E2B48  evidence/originals/buyer_ingame_penalty_screen.png
+ABFC92185C8CD96B6CD2F74D49A207A72C68AE9C737F894FD29A626BA87C621C  evidence/originals/buyer_ingame_scoreboard_jun6.png
+C8CD4042503545FA56CD5C71B15B2F101EC53BF293BC6CE40ED8F0723A48E641  evidence/originals/eldorado_delivery_email.png
+5C27F38C729E1D307436B668EC7187C54659C9B2EA299F7C5231831D4FC40975  evidence/originals/seller_screenshot_mailbox.png
+2543D6EAFD38FDC4C21F388206A84F13BFB8A54B75CB5E9757CAB7AE7D04DF40  evidence/originals/seller_screenshot_penalty.png
+68A79CF666E2474F858E16C8FAA6A394F111A48A3E78D9996C89E193A2995323  evidence/originals/seller_screenshot_search.png
+F2F2BB210166188E6FA2A4BDB14B27D39CD9A70E7B640E446EA8702FBE338763  evidence/originals/seller_video_youtube_copy.mp4
+
+VIDEO FRAMES (extracted from the seller's video; reproducible — see REPRODUCE.md)
+--------------------------------------------------------------------------------
+6C399494796BF4BB2F30463E0C33A015B9624A388291649C832BAC338FB8E2EB  evidence/video_frames/frame_51.62s_nomail.png
+20957B640A7C944C584B89157A73FD545051933608FDBC334CDF55FA813C73A3  evidence/video_frames/frame_51.80s_crossdissolve.png
+BF111B6D8A1F8B43359835A83C9D150008E59030F342C5584E46BA83B911A362  evidence/video_frames/frame_56.0s_mail_and_corner.png
+
+ANALYSIS (annotations drawn on top of the originals above — derived, not source)
+--------------------------------------------------------------------------------
+5FE53982D9BFC42B1608B5C863738AB9FDEDE1E642C19A1C2936503BB953F4D5  analysis/A_screenshot_timestamp_removed.png
+6B924DD20ACA63F30143EAB7A656207769C5F807C54C24B8C9FCE8A0C17E1D2F  analysis/E_video_is_sellers_reporter_account.png
+B9BFECC09922E1BC73A4956E19A664E104E120031B1AF9A8E020E4EE2893BDBE  analysis/F1_video_crossdissolve.png
+8DEBC7026AB03DE38F8B860995C5045ADA1F5E97B592CAA4BC9ECECDCADDAEF8  analysis/F2_video_timezone_mismatch.png
+
+SELLER'S RAW VIDEO (not in repo — exceeds GitHub's 100 MB limit)
+---------------------------------------------------------------
+88BD03697CEFDDA9E7776A5E15E05BB35FAA75DFD1FBBB76E2B56F96C34054D1  seller_video_RAW.mp4  (114,220,908 bytes)
+  Source of truth: the seller uploaded this video to YouTube themselves —
+  https://www.youtube.com/watch?v=e_0rQR3_jCw  (channel "baren").
+  The in-repo seller_video_youtube_copy.mp4 is a download of that same upload.
